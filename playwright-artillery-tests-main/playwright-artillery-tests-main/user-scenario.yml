@@ -1,0 +1,17 @@
+
+config:
+  target: "https://gorest.co.in"
+  phases:
+    - duration: 10
+      arrivalRate: 1
+      name: "Quick test"
+  
+  engines:
+    playwright: {}
+  
+  processor: "./playwright-setup.ts"  
+
+scenarios:
+  - name: "User Creation and Retrieval Flow"
+    engine: playwright
+    testFunction: "userLifecycleScenario"
